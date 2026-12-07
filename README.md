@@ -58,8 +58,8 @@
   **Parallel downloads, ordered installs:** Start up to three individual downloads in parallel while installation stays sequential; avoid duplicate requests for the same module and update ScopeView itself last.
 - **取消剩余任务**：等待当前更新完成，再停止后续更新。<br>
   **Cancel remaining updates:** Let the current update finish, then stop the remaining items.
-- **搜索与排序**：按名称、包名和说明搜索，发现还可搜索作者；为应用、模块和作用域详情分别保存排序规则，支持收藏优先。<br>
-  **Search and sort:** Search names, package names and descriptions, plus authors in Discover; save separate sorting for apps, modules and scope details, with Saved first available.
+- **搜索与排序**：按名称、包名和说明搜索，发现还可搜索作者。各列表分别保存排序。仓库作用域详情可单独选择已启用、已安装或未安装优先，再按组内规则排序。<br>
+  **Search and sort:** Search names, package names and descriptions, plus authors in Discover. Each list saves its own sort order. In repository scope details, you can prioritize enabled, installed or uninstalled modules and sort within each group.
 - **多语言界面**：默认跟随系统语言，也可手动选择简体中文、英文或俄语。<br>
   **Multiple languages:** Follow the system language by default or choose Simplified Chinese, English or Russian manually.
 - **跳转管理器**：从模块详情打开 LSPosed 管理器中的对应模块。<br>
@@ -69,8 +69,8 @@
   **Module notes and diagnostics:** Expand or collapse Markdown release notes. Export logs with per-module associations and state snapshots, plus screen, module and stage context for slow operations.
 - **安装包清理**：默认后台自动清理已安装或旧版本的缓存包与无任务使用的下载残余，扳手中可独立关闭或手动清理；保留待安装、较新版本、失败重试和自身更新核对所需文件。<br>
   **APK cleanup:** Automatically clear installed or older cached APKs and inactive download remnants by default; disable this separately or clean manually in Settings. Pending installs, newer versions, retry files and self-update verification files are retained.
-- **忽略更新与卸载**：在模块卡片的“更多”中永久忽略该模块更新，扳手设置可恢复；忽略项保留显示和主动单独更新，不参与更新计数、批量更新或后台提醒。卸载交由系统确认，返回后核对目标包的实际安装状态。<br>
-  **Ignore updates and uninstall:** Permanently ignore a module through its card's More menu and restore it in Settings. Ignored modules remain visible and can be updated individually, while being excluded from counts, batch updates and reminders. Uninstallation uses system confirmation and checks the target package after return.
+- **忽略更新与卸载**：在模块卡片的「更多」中忽略此版本或始终忽略更新，可在设置恢复。忽略项从更新数量、批量更新和提醒中排除。符合条件的模块可确认后通过 Root 为当前 Android 用户卸载，其他模块沿用系统卸载入口，结果按实际安装状态核对。<br>
+  **Ignore updates and uninstall:** From a module's More menu, ignore one version or all updates. Restore either in Settings. Ignored updates are excluded from counts, batch updates and reminders. Eligible modules can be uninstalled with Root for the current Android user after confirmation. Other modules use the system uninstaller, and ScopeView checks the result.
 
 - **后台更新与提醒**：默认每四小时计划处理模块、作用域和发现列表，有更新时通知；进入应用先显示可操作的缓存。「进入应用时检查模块更新」单独控制，前台目录检查有十分钟冷却；返回前台的本地作用域读取独立静默进行。支持手动下拉刷新，不自动下载或安装；系统可能延后后台任务。<br>
   **Background refresh and reminders:** Schedule module, scope and Discover refreshes every four hours and notify about updates. Show actionable cached lists first. Foreground update checks have a separate switch and a ten-minute cooldown; local scope reads on return remain quiet and independent. Pull to refresh manually. No automatic downloads or installation; Android may delay background jobs.
@@ -78,8 +78,8 @@
   **Configuration backup:** Export and import user settings, appearance, tab position, sort order, bookmarks, ignored modules and custom sources, including effective defaults. Root state, scopes, installation tasks, APKs and catalog caches are excluded.
 - **后台恢复**：可控制开机恢复与进程退出后的后台恢复，授权 Root 后提供一次性开机后备，不自动弹出界面；系统限制及主动强行停止仍按 Android 行为处理。<br>
   **Background recovery:** Control boot restoration and recovery after process exit, with a one-shot Root boot fallback when authorized and no automatic screen launch; Android restrictions and user force-stop remain respected.
-- **M3E / MIUIX 外观**：支持浅深色、系统动态配色、自定义色盘、液态玻璃及独立炫彩导航；首页标签可显隐、拖动排序、自选启动页，栏体高度与底部距离分别设置。<br>
-  **M3E / MIUIX appearance:** Choose light/dark themes, system colors, a custom palette, liquid glass and separate colorful navigation. Show/hide or reorder tabs, choose a startup page, and adjust bar height separately from bottom spacing.
+- **M3E / MIUIX 外观**：选择基础风格、深浅模式、动态取色及自定义配色。液态玻璃、页面炫彩、底栏炫彩可单独开关。首页标签可显隐、拖动排序、自选启动页，栏体高度与底部距离分别设置。<br>
+  **M3E / MIUIX appearance:** Choose a base style, light or dark mode, dynamic colors and a custom palette. Toggle liquid glass, colorful pages and colorful navigation independently. Show, hide or reorder tabs, choose a startup page, and adjust bar height and bottom spacing separately.
 
 ## 使用要求 / Requirements
 
