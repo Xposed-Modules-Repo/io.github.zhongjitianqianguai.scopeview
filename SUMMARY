@@ -1,8 +1,8 @@
 按应用查看作用域，在仓库查找作者声明适用的模块，并集中管理更新。
 View app scopes, find modules declared for an app and manage updates in one place.
 
-发现支持全部、未看与收藏，查看简介、README、历史版本并在应用内下载。
-Discover offers All, Unseen and Saved, with descriptions, README, release history and in-app downloads.
+在发现页按日期筛选模块，管理收藏和忽略列表，查看介绍、历史版本并在应用内下载。
+Filter modules by date, manage saved and ignored modules, read descriptions and download releases in the app.
 
 域见声明为自身的 LSPosed 模块，核心功能不依赖模块激活。
 ScopeView declares itself as an LSPosed module; core features do not depend on module activation.

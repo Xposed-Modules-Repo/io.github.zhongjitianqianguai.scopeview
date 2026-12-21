@@ -40,8 +40,8 @@
 
 ## 主要功能 / Features
 
-- **发现模块**：按全部、未看和收藏浏览仓库，卡片查看简介与版本摘要；支持搜索、通道选择、隐藏已安装/已收藏、Stars 排序、收藏计数和一键看完。<br>
-  **Discover modules:** Browse All, Unseen and Saved with descriptions and release previews; search, choose a channel, hide installed or saved modules, sort by Stars, bookmark and mark unseen modules as seen.
+- **发现模块**。按全部、未看和收藏浏览仓库，按日期筛选或按 Stars 排序。支持搜索、通道选择、隐藏已安装或已收藏的模块、一键看完和从「已忽略」恢复模块。<br>
+  **Discover modules.** Browse All, Unseen and Saved, filter by date or sort by Stars. Search, switch channels, hide installed or saved modules, mark all as seen and restore modules from Ignored.
 - **按需查看详情**：在卡片展开当前通道下载，另开详情查看 README、发布说明和历史版本；固定版本与下载入口便于跳过长文，APK 附件可在应用内下载、校验并通过 Root 或系统安装器安装。<br>
   **Details on demand:** Expand current-channel downloads in a card, or open details for the README, release notes and history. A fixed version and download shortcut bypasses long text; download and verify APK attachments in the app, then install with Root or the system installer.
 - **按应用查看模块**：「本地」查看设备上的作用域配置。「仓库」按应用包名合并仓库声明和已安装 APK 的推荐，标明来源，默认显示有匹配模块的应用。<br>
@@ -65,8 +65,8 @@
 - **跳转管理器**：从模块详情打开 LSPosed 管理器中的对应模块。<br>
   **Open in Manager:** Open the corresponding module in LSPosed Manager from its details.
 
-- **模块日志与诊断**：展开或收起模块发布说明，支持 Markdown；导出日志包含各模块的关联和状态快照，慢操作标明界面、模块与阶段。<br>
-  **Module notes and diagnostics:** Expand or collapse Markdown release notes. Export logs with per-module associations and state snapshots, plus screen, module and stage context for slow operations.
+- **模块日志与诊断**。模块更新日志支持 Markdown。导出诊断日志时会对包名等信息脱敏，保留主题、模块状态和慢操作记录。分享前请检查内容。<br>
+  **Module notes and diagnostics.** Read Markdown release notes. Exported diagnostics mask package names and include theme settings, module status and slow operations. Review the file before sharing.
 - **安装包清理**：默认后台自动清理已安装或旧版本的缓存包与无任务使用的下载残余，扳手中可独立关闭或手动清理；保留待安装、较新版本、失败重试和自身更新核对所需文件。<br>
   **APK cleanup:** Automatically clear installed or older cached APKs and inactive download remnants by default; disable this separately or clean manually in Settings. Pending installs, newer versions, retry files and self-update verification files are retained.
 - **忽略更新与卸载**：在模块卡片的「更多」中忽略此版本或始终忽略更新，可在设置恢复。忽略项从更新数量、批量更新和提醒中排除。符合条件的模块可确认后通过 Root 为当前 Android 用户卸载，其他模块沿用系统卸载入口，结果按实际安装状态核对。<br>
@@ -111,8 +111,8 @@ The Xposed entry only writes a framework log when ScopeView's main process loads
 5. 更新检查沿用管理器的来源和通道，兼容 Vector 的“仅正式版 / 包含预发布版”；联网失败时保留可用缓存。<br>
    Update checks follow the Manager’s source and channel, including Vector’s stable-only and prerelease-inclusive modes, and retain usable cached results when requests fail.
 
-6. 打开“发现”，按全部、未看或收藏浏览；在卡片展开下载，进入详情查看 README 和历史版本。<br>
-   Open Discover to browse All, Unseen or Saved, expand downloads in a card, and open details for the README and version history.
+6. 打开「发现」，按日期筛选，在卡片内展开下载。点击卡片标题查看介绍和历史版本，或在「已忽略」中恢复模块。<br>
+   Open Discover to filter by date and expand downloads on a card. Tap its title for the README and release history, or restore a module from Ignored.
 
 ## 使用说明 / Usage notes
 
