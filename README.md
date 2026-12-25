@@ -168,3 +168,10 @@ Scope records retain Android user IDs, while app names and installation status a
 
 Android 的同包 APK 由多个用户共享，因此更新模块也会更新其他已安装该模块的用户所使用的程序代码。<br>
 Android shares package code across users, so updating a module also updates the code used by other users who have that package installed.
+
+## 支持作者<br>Support the author
+
+如果你愿意赞赏，可以用微信扫描下方的码。<br>
+To support the project, scan the code below with WeChat.
+
+<a href="./assets/wechat-appreciation.jpg"><img src="./assets/wechat-appreciation.jpg" alt="微信赞赏码 / WeChat appreciation code" width="420"></a>
